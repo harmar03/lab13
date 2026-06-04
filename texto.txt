@@ -1,0 +1,6 @@
+Hola mundo, este es un archivo de prueba.
+Contiene varias líneas de texto para analizar.
+La tercera línea tiene algunas palabras más largas: extraordinario, magnifico, increíble.
+Esta es la cuarta y última línea del archivo.
+hola calajo
+bye bye

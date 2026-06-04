@@ -1,0 +1,4 @@
+Archivo analizado: texto.txt
+Líneas:     6
+Palabras:   39
+Caracteres: 244
