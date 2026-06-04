@@ -1,4 +1,7 @@
+Directorio actual: C:\Users\marti\multimedios\Lab13
 Archivo analizado: texto.txt
+Tamaño:     250.0 B
+Modificado: 4/6/2026, 2:41:35 p. m.
 Líneas:     6
 Palabras:   39
 Caracteres: 244
